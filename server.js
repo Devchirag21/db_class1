@@ -3,6 +3,8 @@ const app = express();
 
 const bodyParser = require('body-parser');
 
+//do 
+// it's is the starting of database and backend
 app.use(bodyParser.json());
 
 app.listen(8000, () => {
